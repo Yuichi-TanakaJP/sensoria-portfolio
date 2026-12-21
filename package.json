@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/record-build-version.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "test": "npm run build && node --test tests/*.test.mjs"
